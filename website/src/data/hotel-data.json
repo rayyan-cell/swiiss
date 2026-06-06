@@ -1,0 +1,256 @@
+{
+  "hotel": {
+    "name": "Royal Swiss Lahore",
+    "brand": "Swiss International Hotels & Resorts",
+    "star_rating": 5,
+    "tagline": "International Quality - Local Affinity",
+    "description": "Located close to the Allama Iqbal International Airport and a short drive into Lahore's city center. The luxury Royal Swiss Lahore is perfectly situated for business and leisure travel. A brand-new state-of-the-art international luxury hotel in Pakistan.",
+    "short_description": "Lahore's only International Five Star hotel with 310 rooms, Spa, Fitness gym, pool, Restaurants, Cafe & Executive lounge."
+  },
+
+  "contact": {
+    "address": {
+      "full": "Opposite Cargo Complex, Allama Iqbal International Airport, Lahore, Punjab 54800, Pakistan",
+      "street": "12C Zarrar Shaheed Rd, Block C Guldasht Town",
+      "city": "Lahore",
+      "province": "Punjab",
+      "country": "Pakistan",
+      "postal_code": "54800",
+      "coordinates": {
+        "lat": 31.5619,
+        "lng": 74.3481
+      }
+    },
+    "phone": "+92 (42) 111 000 329",
+    "email": "reservations@royalswisslahore.com",
+    "website": "https://royalswisslahore.com",
+    "brand_website": "https://swissinternationalhotels.com"
+  },
+
+  "rooms_and_suites": {
+    "total_rooms": 310,
+    "room_types": [
+      "Deluxe Room",
+      "Executive Room",
+      "Premier Room",
+      "Standard Suite (Executive Suite) - 1 King Bed, Sleeps 3",
+      "Presidential Suite - Multiple Beds, 1 Bedroom",
+      "Deluxe Single Room - 1 Twin Bed, City View"
+    ],
+    "room_amenities": [
+      "Air conditioning",
+      "Flat-screen TV with satellite channels",
+      "Electric tea pot / Coffee maker",
+      "Minibar",
+      "In-room safe",
+      "Premium bedding with down comforters",
+      "Pillow menu",
+      "Blackout drapes",
+      "Private bathroom with deep soaking bathtub",
+      "Walk-in shower",
+      "Complimentary toiletries",
+      "Hairdryer",
+      "Bathrobes & slippers",
+      "Work desk",
+      "Soundproofing",
+      "Executive lounge access (selected rooms)",
+      "Free bottled water",
+      "Free WiFi"
+    ]
+  },
+
+  "dining": {
+    "restaurants": 3,
+    "venues": [
+      {
+        "name": "Swiss Flavours Restaurant & Lounge",
+        "type": "Multi-cuisine restaurant",
+        "description": "Serving Regional to Asian delicacies"
+      },
+      {
+        "name": "Swiss Cafe - Leafs & Beans",
+        "type": "Cafe",
+        "description": "Epitome of luxury café experience, every sip and bite is exquisite"
+      },
+      {
+        "name": "Grill Room",
+        "type": "Steakhouse / Grill"
+      },
+      {
+        "name": "TED&Co Bar and Lounge",
+        "type": "Bar & Lounge"
+      },
+      {
+        "name": "Noodles & Rice",
+        "type": "Asian specialty restaurant"
+      }
+    ],
+    "breakfast": "Complimentary buffet breakfast included",
+    "special_diets": "Special diet menus available on request"
+  },
+
+  "amenities_and_facilities": {
+    "pool": {
+      "type": "Outdoor rooftop pool",
+      "description": "With lifeguard service",
+      "bar": "Inspirations Pool Bar"
+    },
+    "spa_and_wellness": {
+      "name": "Inspirations Spa",
+      "services": [
+        "Massage",
+        "Body treatments",
+        "Facials",
+        "Body wraps",
+        "Body scrubs",
+        "Couples treatment rooms",
+        "Hot tub",
+        "Steam room",
+        "Sauna"
+      ]
+    },
+    "fitness": {
+      "name": "Inspirations Gym",
+      "type": "24-hour fitness center"
+    },
+    "business": {
+      "meeting_rooms": 4,
+      "services": [
+        "Business center",
+        "Meeting/Banquet facilities",
+        "Fax/photocopying"
+      ]
+    },
+    "other_amenities": [
+      "Free airport shuttle",
+      "Free self parking",
+      "Free WiFi in public areas",
+      "Concierge service",
+      "24-hour front desk",
+      "Room service",
+      "Currency exchange",
+      "Luggage storage",
+      "Laundry service",
+      "Daily housekeeping",
+      "Nightly turndown service",
+      "Mini-market on site",
+      "Beauty salon",
+      "Barber shop",
+      "Kids buffet",
+      "Cribs available",
+      "Elevator / Wheelchair accessible",
+      "Designated smoking areas",
+      "Safety deposit boxes",
+      "CCTV security",
+      "Valet parking"
+    ]
+  },
+
+  "location_and_transport": {
+    "airport": {
+      "name": "Allama Iqbal International Airport (LHE)",
+      "distance_km": 0.5,
+      "distance_miles": 0.4,
+      "shuttle": "Free airport shuttle service"
+    },
+    "city_center_distance_km": 7,
+    "nearby_attractions": [
+      { "name": "Army Museum", "distance_km": 7 },
+      { "name": "Ayub Stadium", "distance_km": 6.6 },
+      { "name": "Mall of Lahore", "distance_km": 8 },
+      { "name": "Gaddafi Stadium", "distance_km": 7.4 },
+      { "name": "Shalimar Gardens", "distance_km": 8 },
+      { "name": "Bagh-e-Jinnah", "distance_km": 8.4 },
+      { "name": "Lahore Zoo", "distance_km": 8.9 },
+      { "name": "Lahore Museum", "distance_km": 11.1 },
+      { "name": "Lahore Fort", "distance_km": 11.7 },
+      { "name": "Badshahi Mosque", "distance_km": 11.7 },
+      { "name": "Wagah Border", "distance_km": 25.7 },
+      { "name": "Minar-e-Pakistan", "distance_km": 12.4 },
+      { "name": "Wazir Khan Mosque", "distance_km": 10.8 },
+      { "name": "Defence Raya Golf & Country Club", "distance_km": 13 }
+    ]
+  },
+
+  "policies": {
+    "check_in": "2:00 PM",
+    "check_out": "12:00 PM",
+    "parking": "Free private parking",
+    "cancellation": "Varies by room type and provider"
+  },
+
+  "ratings_and_reviews": {
+    "tripadvisor": {
+      "rating": 4.7,
+      "max": 5,
+      "review_count": 312,
+      "rank": "#6 of 101 hotels in Lahore",
+      "award": "Travelers' Choice"
+    },
+    "booking_com": {
+      "rating": 8.2,
+      "max": 10,
+      "review_count": 869
+    },
+    "expedia": {
+      "rating": 8.4,
+      "max": 10,
+      "review_count": 129
+    },
+    "google_hotels": {
+      "rating": 8.4,
+      "max": 10,
+      "review_count": 809
+    },
+    "trivago": {
+      "rating": 8.8,
+      "max": 10,
+      "rating_count": 8485
+    }
+  },
+
+  "gds_codes": {
+    "amadeus": "YX-LHERSL",
+    "apollo_galileo": "YX-F7304",
+    "sabre": "YX-381203",
+    "worldspan": "YX-LHERS"
+  },
+
+  "social_media": {
+    "facebook": "https://www.facebook.com/RoyalSwissLahore/",
+    "instagram": "https://www.instagram.com/royal.swiss.lahore/",
+    "linkedin": "https://www.linkedin.com/company/royalswisslahore"
+  },
+
+  "seo_keywords": [
+    "Royal Swiss Lahore",
+    "Royal Swiss Hotel Lahore",
+    "5 star hotel Lahore",
+    "Luxury hotel Lahore",
+    "Hotel near Lahore Airport",
+    "Best hotel in Lahore",
+    "Airport hotel Lahore",
+    "Swiss International Lahore",
+    "Lahore Pakistan hotel",
+    "Luxury accommodation Lahore",
+    "Royal Swiss Lahore Airport",
+    "Lahore 5 star hotel deals"
+  ],
+
+  "website_sections_for_build": {
+    "required_pages": [
+      "Home / Hero",
+      "About Us",
+      "Rooms & Suites",
+      "Dining",
+      "Spa & Wellness",
+      "Events & Meetings",
+      "Gallery",
+      "Location",
+      "Contact",
+      "Book Now"
+    ],
+    "design_style": "Luxury, premium, gold-accented, dark ivory tones, Swiss-inspired elegance with Pakistani cultural touches",
+    "target_audience": ["Business travelers", "Leisure tourists", "Transit passengers", "Event/wedding planners", "Corporate clients"]
+  }
+}
